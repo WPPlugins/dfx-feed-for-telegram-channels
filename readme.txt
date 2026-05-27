@@ -4,7 +4,7 @@ Tags: telegram, channel, feed, shortcode, block
 Requires at least: 5.0
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 2.0.1
+Stable tag: 2.0.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -32,7 +32,7 @@ DFX Feed for Telegram Channels mirrors messages from one or more Telegram channe
 3. In WordPress admin, go to **Settings → Telegram Feed**.
 4. Create a Telegram bot via [@BotFather](https://t.me/botfather), paste the bot token into the settings page, and save.
 5. Add the bot as an **administrator** of every channel you want to mirror.
-6. Add a shortcode such as `[dfxfftc_channel_feed channel="@yourchannel" count="10"]` to a page, or use the "Telegram Channel Feed" Gutenberg block / Elementor widget.
+6. Add a shortcode such as `[dfxfftc_channel_feed channel="@yourchannel" count="10"]` to a page, or use the "Feed for Telegram Channels" Gutenberg block / Elementor widget.
 
 Note: messages posted in the channel **before** the bot was added are not retrievable via the Bot API.
 
@@ -76,6 +76,9 @@ Telegram Bot API, provided by Telegram FZ-LLC.
 * Bot API documentation: https://core.telegram.org/bots/api
 
 == Changelog ==
+
+= 2.0.2 =
+* Replace all remaining old plugin name references with new name.
 
 = 2.0.1 =
 * Sanitize nonce inputs with sanitize_text_field(wp_unslash()) before wp_verify_nonce().
